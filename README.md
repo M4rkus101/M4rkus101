@@ -1,15 +1,10 @@
-<p><p align="center">
-WIP
+
+# WIP
 
 
 <p><p align="center">
-<img width="796" height="404" alt="seeds." src="https://github.com/user-attachments/assets/b82c40dc-2efa-4c8b-9792-e50e537619a3" />
+<img width="847" height="438" alt="image" src="https://github.com/user-attachments/assets/fc785132-ac40-4bfe-9e2a-322c22558f02" />
 
-
-<p><p align="center">
-<img width="52" height="66" alt="image" src="https://github.com/user-attachments/assets/07a47179-953b-4616-9d72-d9de450ff448" />
-<a href="https://hits.sh/github.com/M4rkuS101/"><img alt="Hits" src="https://hits.sh/github.com/M4rkuS101.svg?style=flat-square&label=seeds.&color=4e5d43&labelColor=6d7367"/></a>
-   
    <p><p align="center">
   <a href="https://discord.com/users/1356558958222901299">
     discord
@@ -32,8 +27,12 @@ WIP
   <a href="https://frozi.lol/m4rkus101">
     frozi.lol
   </a>
+  
+<p><p align="center">
+<img width="52" height="66" alt="image" src="https://github.com/user-attachments/assets/07a47179-953b-4616-9d72-d9de450ff448" />
+<a href="https://hits.sh/github.com/M4rkuS101/"><img alt="Hits" src="https://hits.sh/github.com/M4rkuS101.svg?style=flat-square&label=seeds.&color=4e5d43&labelColor=6d7367"/></a>
 
 
-<p align="center">
+<p align="left">
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31b7rlheccpc6whjf7ppqftkif6y&cover_image=true&theme=novatorem&show_offline=true&background_color=271932&interchange=false&profanity=false&hide_remaster=false&bar_color=3d2546&bar_color_cover=false">
 
