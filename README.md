@@ -32,6 +32,6 @@
 <img width="52" height="66" alt="image" src="https://github.com/user-attachments/assets/07a47179-953b-4616-9d72-d9de450ff448" />
 <a href="https://hits.sh/github.com/M4rkuS101/"><img alt="Hits" src="https://hits.sh/github.com/M4rkuS101.svg?style=flat-square&label=%CB%A2%E1%B5%89%E1%B5%89%E1%B5%88%CB%A2&color=db2506&labelColor=294d0a"/></a>
 
-<p align="left">
+<p align="center">
 <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31b7rlheccpc6whjf7ppqftkif6y&cover_image=true&theme=novatorem&show_offline=true&background_color=271932&interchange=false&profanity=false&hide_remaster=false&bar_color=3d2546&bar_color_cover=false">
 
