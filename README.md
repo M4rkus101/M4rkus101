@@ -22,8 +22,6 @@
   <a href="https://guns.lol/Mark101">
     guns.lol
   </a>
-,
-  </a>
   
 <p><p align="center">
 <img width="52" height="66" alt="image" src="https://github.com/user-attachments/assets/07a47179-953b-4616-9d72-d9de450ff448" />
