@@ -24,9 +24,6 @@
   </a>
 ,
   </a>
-  <a href="https://frozi.lol/m4rkus101">
-    frozi.lol
-  </a>
   
 <p><p align="center">
 <img width="52" height="66" alt="image" src="https://github.com/user-attachments/assets/07a47179-953b-4616-9d72-d9de450ff448" />
