@@ -14,7 +14,7 @@ Tempest's Rochas313:        </a>
     THE-TEMPIST
   </a>
 
-https://github.com/pt-fashion
+
 <p><p align="center">
 pt's Alan:     </a>
   <a href="https://github.com/pt-fashion">
