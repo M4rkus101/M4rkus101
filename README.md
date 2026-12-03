@@ -3,7 +3,7 @@
 
 
 <p><p align="center">
-pt's Mark101 from TBoTV:        </a>
+pt's Mark101:        </a>
   <a href="https://github.com/Ponytowns-rewards">
     Ponytown-rewards
   </a>
@@ -14,7 +14,12 @@ Tempest's Rochas313:        </a>
     THE-TEMPIST
   </a>
 
-
+https://github.com/pt-fashion
+<p><p align="center">
+pt's Alan:     </a>
+  <a href="https://github.com/pt-fashion">
+    pt-fashion
+  </a>
 <p><p align="center">
 <img width="847" height="438" alt="image" src="https://github.com/user-attachments/assets/fc785132-ac40-4bfe-9e2a-322c22558f02" />
 
