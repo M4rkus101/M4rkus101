@@ -21,6 +21,12 @@ pt's Alan(AaL):     </a>
   </a>
   
 <p><p align="center">
+Cappy0 & Rochas131(duo):     </a>
+  <a href="https://github.com/pt-ship-nominations">
+    pt-ship-nominations
+  </a>
+  
+<p><p align="center">
 <img width="847" height="438" alt="image" src="https://github.com/user-attachments/assets/fc785132-ac40-4bfe-9e2a-322c22558f02" />
 
    <p><p align="center">
