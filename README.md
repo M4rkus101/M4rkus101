@@ -9,9 +9,12 @@ pt's Mark101:        </a>
   </a>
 
 <p><p align="center">
-Tempest's Rochas313:        </a>
+pt(+tempest)'s Rochas313:        </a>
   <a href="https://github.com/THE-TEMPIST">
     THE-TEMPIST
+  </a> , </a>
+  <a href="https://github.com/pt-everypony">
+    pt-everypony
   </a>
 
 <p><p align="center">
