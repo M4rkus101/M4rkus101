@@ -27,7 +27,7 @@ nominations :
   </a>
   
 <p><p align="center">
-<img width="680" height="510" alt="tbotv-the-bottom-of-the-void" src="https://github.com/user-attachments/assets/b50da1ac-80c6-4c52-b1c0-07ac260f96e0" />
+<img width="780" height="510" alt="tbotv-the-bottom-of-the-void" src="https://github.com/user-attachments/assets/b50da1ac-80c6-4c52-b1c0-07ac260f96e0" />
 
    <p><p align="center">
   <a href="https://discord.com/users/1356558958222901299">
