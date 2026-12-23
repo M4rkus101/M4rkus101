@@ -25,6 +25,10 @@ nominations :
   <a href="https://github.com/pt-ship-nominations">
     pt-ship-nominations
   </a>
+  ,
+  <a href="https://github.com/pt-friendships">
+    pt-friendships
+  </a>
   
 <p><p align="center">
 <img width="780" height="510" alt="tbotv-the-bottom-of-the-void" src="https://github.com/user-attachments/assets/b50da1ac-80c6-4c52-b1c0-07ac260f96e0" />
